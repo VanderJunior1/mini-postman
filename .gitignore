@@ -1,0 +1,3 @@
+variaveis.json
+*.json.tmp
+*.json.corrompido-*

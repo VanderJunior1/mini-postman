@@ -1,0 +1,26 @@
+{
+  "teste": {
+    "metodo": "GET",
+    "url": "http://localhost:8080/adfdf",
+    "headers": "Authorization: Bearer TOKEN",
+    "body": ""
+  },
+  "teste3": {
+    "metodo": "GET",
+    "url": "http://localhost:8080/",
+    "headers": "Authorization: Bearer {{token}}",
+    "body": ""
+  },
+  "cep": {
+    "metodo": "GET",
+    "url": "viacep.com.br/ws/38405476/json/",
+    "headers": "",
+    "body": ""
+  },
+  "batseguro_token": {
+    "metodo": "GET",
+    "url": "http://localhost:8080/",
+    "headers": "@token = data.token",
+    "body": ""
+  }
+}
